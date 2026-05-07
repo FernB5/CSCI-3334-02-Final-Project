@@ -1,0 +1,35 @@
+Generated task mix:
+ IO tasks: 721
+ CPU tasks: 279
+
+== FIFO simulation ==
+1000 tasks, target 70% IO / 30% CPU, 8 workers, cap 100%
+
+— results —
+total runtime            : 37800 ms
+makespan                 : 37800 ms
+tasks completed          : 1000 (IO=721, CPU=279)
+avg wait time            : 8994.36 ms
+avg turnaround time      : 9194.36 ms
+max wait time            : 17620 ms (task #999)
+avg CPU usage            : 89.79 %
+avg workers active       : 5.29 / 8
+monitor samples          : 3781
+monitor csv              : monitor_fifo.csv
+
+== Optimized simulation ==
+1000 tasks, target 70% IO / 30% CPU, 8 workers, cap 100%
+
+— results —
+total runtime            : 35600 ms
+makespan                 : 35600 ms
+tasks completed          : 1000 (IO=721, CPU=279)
+avg wait time            : 9256.92 ms
+avg wait (IO only)       : 11198.34 ms
+avg wait (CPU only)      : 4239.86 ms
+avg turnaround time      : 9456.92 ms
+max wait time            : 16180 ms (task #582)
+avg CPU usage            : 95.34 %
+avg workers active       : 5.62 / 8
+monitor samples          : 3561
+monitor csv              : monitor_optimized.csv
