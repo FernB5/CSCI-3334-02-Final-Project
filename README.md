@@ -1,5 +1,4 @@
 # CSCI-3334-02-Final-Project
-# CPU Dispatcher Simulation
 ## Project Summary
 This project simulates a CPU task dispatcher using Rust. The simulation compares two scheduling strategies:
 
@@ -121,7 +120,7 @@ I used the following tools while working on this project:
 
 - Github Codespaces Rust compiler and Cargo for building, running, and testing the program.
 - The `rand` crate for random task generation.
-- ChatGPT for help with debugging, code structure, and improving the scheduler design.
+- ChatGPT for help with debugging and improving the scheduler design.
 
 One piece of advice I accepted was to use a fixed random seed with the `rand` crate. This made the task generation random but repeatable, which keeps the FIFO and Optimized comparison fair.
 
